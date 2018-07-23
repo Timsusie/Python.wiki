@@ -2,3 +2,18 @@ Welcome to the Python wiki
 # when using modules
 1. create modules in script
 2. import modules_name
+
+***
+
+`import fibo as dd`
+
+`dd.fib(500)`   > > 1 1 2 3 5 8 13 21 34 55 89 144 233 377
+
+`dd.fib2(400)`  > > [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377]
+
+[Python tutorials](https://docs.python.org/2.7/tutorial/modules.html)
+
+`from fibo import fib as fibonacci`
+
+`fibonacci(500)` > > 1 1 2 3 5 8 13 21 34 55 89 144 233 377
+
