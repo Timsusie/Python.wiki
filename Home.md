@@ -17,3 +17,7 @@ Welcome to the Python wiki
 
 `fibonacci(500)` > > 1 1 2 3 5 8 13 21 34 55 89 144 233 377
 
+***
+[__name__ == "__main__"](https://stackoverflow.com/questions/419163/what-does-if-name-main-do)
+
+[Executing modules as scripts](https://docs.python.org/2.7/tutorial/modules.html)
