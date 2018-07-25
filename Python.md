@@ -23,3 +23,4 @@ Welcome to the Python wiki
 [Executing modules as scripts](https://docs.python.org/2.7/tutorial/modules.html)
 
 ***
+[User-defined Exceptions](https://docs.python.org/2.7/tutorial/errors.html)>not understand yet
