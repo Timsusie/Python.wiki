@@ -9,3 +9,5 @@ The error is caused by (or at least detected at) the token preceding the arrow: 
 promptly> 及时地
 
 eligible> 合格的
+
+stale information> 陈旧的信息
