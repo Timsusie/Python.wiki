@@ -24,3 +24,6 @@ Welcome to the Python wiki
 
 ***
 [User-defined Exceptions](https://docs.python.org/2.7/tutorial/errors.html)>not understand yet
+
+***
+zip [ZIP use](https://stackoverflow.com/questions/15819980/calculate-mean-across-dimension-in-a-2d-array)
