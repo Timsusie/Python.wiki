@@ -27,3 +27,19 @@ Welcome to the Python wiki
 
 ***
 zip [ZIP use](https://stackoverflow.com/questions/15819980/calculate-mean-across-dimension-in-a-2d-array)
+
+***
+range()
+
+
+    >>> a = ['Mary', 'had', 'a', 'little', 'lamb']
+    >>> for i in range(len(a)):
+    ...     print i, a[i]
+    ...
+    0 Mary
+    1 had
+    2 a
+    3 little
+    4 lamb
+
+
