@@ -71,4 +71,21 @@ Keyword Arguments
     sketch : Cheese Shop Sketch
 
 ***
+function enumerate()
 
+    >>> for i, v in enumerate(['tic', 'tac', 'toe']):
+    ...     print i, v
+    ...
+    0 tic
+    1 tac
+    2 toe
+
+***
+method iterates()
+
+    >>> knights = {'gallahad': 'the pure', 'robin': 'the brave'}
+    >>> for k, v in knights.iteritems():
+    ...     print k, v
+    ...
+    gallahad the pure
+    robin the brave
