@@ -89,3 +89,18 @@ method iterates()
     ...
     gallahad the pure
     robin the brave
+
+***
+类的调用
+    class a:
+        def __init__(self):
+            self.arr1 = "i am xiaobai"
+ 
+        def print_out(self,x):
+            print x
+    class b:
+        def main(self):
+            mya = a() 
+            mya.print_out(mya.arr1)
+    bn = b() 
+    bn.main()
