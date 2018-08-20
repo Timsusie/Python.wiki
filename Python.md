@@ -104,3 +104,7 @@ method iterates()
             mya.print_out(mya.arr1)
     bn = b() 
     bn.main()
+
+***
+[sort reverse](https://www.dr-chuck.com/csev-blog/2010/01/fun-python-syntax-operator-itemgetter-sorted-and-lambda-functions-oh-my/)
+
